@@ -1,0 +1,145 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+html{
+    scroll-behavior: smooth;
+    scroll-padding-top: 50px ;
+}
+body{
+    background-color: black;
+    color: white;
+}
+.img-topo img{
+    height: 400px;
+    width: 600px;
+    border-radius: 30px ;
+    animation: flutuar 2s ease-in-out infinite alternate;
+}
+@keyframes flutuar{
+    0%{
+        transform: translateY(-30px);
+    }
+    100%{
+        transform: translateY(30px);
+    }
+}
+@keyframes pulsar{
+    0%{
+        transform: scale(1);
+    }
+    100%{
+        transform: scale(1.067);
+    }
+}
+.img-topo{
+    margin-left: 300px;
+    margin-right: 50px;
+}
+.txt-topo{
+    font-size: 23px;
+    margin-left: 100px;
+}
+.txt-topo p{
+    text-align: center;
+}
+.flex{
+    display: flex;
+}
+section.topo .flex{
+    align-items: center;
+    justify-content: center;
+    margin-top: 110px;
+}
+section.topo{
+    text-align: center;
+    padding: 80px 4%;
+    margin-top: 50px;
+}
+section.topo h1{
+    font-size: 40px;
+}
+span{
+    color: #9B111E;
+}
+.txt-famosa{
+    text-align: center;
+}
+section.famosa{
+    margin-top: 200px;
+    padding: 80px 4%;
+}
+.txt-famosa{
+    font-size: 23px;
+    margin-left: 100px;
+    margin-top: 100px;
+}
+.txt-famosa p{
+    text-align: center;
+}
+video{
+    height: 100%;
+    width: 800px;
+    margin-left: -20px;
+    border: none;
+}
+section.famosa{
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+section.famosa h1{
+    font-size: 40px;
+    text-align: center;
+    margin-bottom: 70px;
+}
+section.famosa h1 span{
+    color: #9B111E;
+}
+section.sobre{
+    margin-top: 200px;
+    padding: 80px 8%;
+}
+section.sobre h1{
+    line-height: 30px;
+    font-size: 34px;
+    text-align: center;
+    margin-bottom: 70px;
+}
+section.sobre img{
+    height: 500px;
+    margin-left: 400px;
+    animation: pulsar 3s ease-in-out alternate infinite;
+}
+section.sobre .flex{
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+section.sobre p{
+    font-size: 18px;
+}
+footer{
+    align-items: center;
+    justify-content: center;
+    padding: 80px 4%;
+    margin-top: 200px;
+}
+hr{
+    border: 2px solid #9B111E;
+}
+section.music .flex{
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+}
+section.music video{
+    margin-top: 0;
+}
+section.music{
+    padding: 80px 4%;
+    margin-top: 200px;
+}
